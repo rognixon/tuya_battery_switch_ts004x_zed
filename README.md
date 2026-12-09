@@ -136,7 +136,7 @@ Download the **`ts0046-ihseno-6key-v04`** artifact from the **Actions** tab afte
      * `3V3` -> `3V3` (Pin 8) ideally via a switch so it can be booted during activation
      * `GND` -> `GND` (Pin 9)
      * `TXD` -> `SWS` (bottom edge pad)
-   * Open [pvvx's TLSR825x USB-COM Flash Writer](https://github.io) in a WebSerial-capable browser (Chrome/Edge).
+   * Open [pvvx's TLSR825x USB-COM Flash Writer](https://pvvx.github.io/ATC_MiThermometer/USBCOMFlashTx.html) in a WebSerial-capable browser (Chrome/Edge).
    * Click **Open**, select your CP2102 COM port, select the compiled `bin/tuya_battery_switch_ts004x_zed_model_6_V*.bin` file, set baud as 115200 and activation time of 1 second.  Click **Write to Flash** (toggle/switch-on `3V3` power during the 1sec activation so the chip enters SWS mode).
    * *(Future firmware updates can be pushed wirelessly via Zigbee2MQTT OTA using the `.zigbee` file.)*
 2. **Pairing:** Press any button **5 times quickly**, then **press and hold on the 6th press for ~2 seconds** until the LEDs flash steadily to join Zigbee2MQTT (recognized as **`TS0046-z-SlD`**).
